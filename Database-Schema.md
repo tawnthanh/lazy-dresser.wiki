@@ -91,7 +91,7 @@
   - One-to-many relationship association with "Occasions" table
   - Many-to-many relationship association with "Outfits" table through "ClosetOutfits"
 
-## 8. OutfitList (Bonus Feature Table)
+## 8. ClosetOutfit (Bonus Feature Table)
 | Column | Type | Details |
 |--------|------|---------|
 |id      |serial|PK       |
