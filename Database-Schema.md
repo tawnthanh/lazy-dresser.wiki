@@ -1,6 +1,6 @@
 [Database Schema Image](https://drawsql.app/app-academy-23/diagrams/lazy-dresser-1)
 
-  ![Database Schema Image](https://github.com/tawnthanh/lazy-dresser/raw/master/wireframe/database-schema.png)
+  ![Database Schema Image](wireframe/database-schema.png)
 
   ## 1. Users
   | Column | Type | Details |
