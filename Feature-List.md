@@ -7,6 +7,7 @@
 * Users can't use certain features without logging in (add item to inventory, create outfits, view outfits/items, and randomize for an outfit)
 
 # 3. Items
+* Add an item into their inventory.
 * A list of all the items the users has uploaded, which are all organized based on type of item.
 * Only logged in user can view their own items.
 * Users can click on picture of item and it will show further details about the item. 
