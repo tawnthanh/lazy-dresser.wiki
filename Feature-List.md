@@ -1,8 +1,8 @@
 # 1. Hosting on Heroku
 * Hosted on a live link that never sleeps
 
-# 2. New account creation, login, and guest/demo login
-* Users can sign up, sign in, log out
+# 2. New account creation, login, guest/demo login, and delete account.
+* Users can sign up, sign in, log out and delete account. 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (add item to inventory, create outfits, view outfits/items, and randomize for an outfit)
 
