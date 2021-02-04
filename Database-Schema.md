@@ -45,6 +45,7 @@
   |id      |serial|PK       |
   |title|string(150)|not null|
   |description|string(1000)| |
+  |imgUrl|string(1000)|not null |
   |primaryColor|string(50)|not null|
   |secondaryColor|string(50)|not null|
   |itemTypeId|int|not null, FK ("ItemTypes")|
